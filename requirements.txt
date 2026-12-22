@@ -1,0 +1,2 @@
+websockets==14.2
+openai==1.68.2
